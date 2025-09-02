@@ -1,0 +1,11 @@
+# requirements.txt
+streamlit
+python-dotenv
+langchain
+langchain-ollama
+langchain-community
+langchain-openai
+supabase
+pypdf
+rank_bm25
+duckduckgo-search
